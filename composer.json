@@ -1,0 +1,10 @@
+{
+    "name": "lena/zad8",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Lena\\Zad8\\": "src/"
+        }
+    },
+    "require": {}
+}
